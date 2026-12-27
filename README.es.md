@@ -27,7 +27,7 @@ En el primer uso, tu asistente propone tu propia estructura y pide aprobación a
 
 ## ¿Cómo lo uso?
 
-1. Descarga el ZIP instalable y súbelo a una conversación de ChatGPT con acceso a Plugin Creator y Pages nativas. Pide instalar el plugin.
+1. [Descarga el ZIP instalable](https://github.com/FelipeRamon123/routine-manager/releases/tag/v1.0.0) y súbelo a una conversación de ChatGPT con acceso a Plugin Creator y Pages nativas. Pide instalar el plugin.
 2. Invoca **Routine Manager**: "Ayúdame a configurar mi centro de operaciones según mis responsabilidades. Propón la estructura primero y deja que apruebe las fuentes y el plan".
 3. Aprueba el plan concreto. El asistente comprueba los recursos existentes, crea solo los módulos elegidos y devuelve los enlaces a tu centro.
 4. Después, di "Registra esta tarea", "Actualiza el proyecto", "Registra esta sesión de estudio" o "Revisa mi centro".
@@ -54,3 +54,5 @@ python scripts/center.py audit --root ./my-center
 Abre `my-center/index.html`. El asistente actualiza registros con el contrato y la revisión vigente; no hay comandos de eliminación ni programación.
 
 [Instrucciones de la skill](skills/routine-manager/SKILL.md) · [Adaptadores](skills/routine-manager/references/hosts.md) · [Referencias](REFERENCES.md)
+
+[Licencia MIT](LICENSE) · Versión 1.0.0

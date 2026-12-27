@@ -27,7 +27,7 @@ Na primeira utilização, o assistente propõe a estrutura da pessoa e pede apro
 
 ## Como utilizar?
 
-1. Baixe o ZIP instalável e envie a uma conversa do ChatGPT com acesso ao Plugin Creator e às Pages nativas. Peça para instalar o plugin.
+1. [Baixe o ZIP instalável](https://github.com/FelipeRamon123/routine-manager/releases/tag/v1.0.0) e envie a uma conversa do ChatGPT com acesso ao Plugin Creator e às Pages nativas. Peça para instalar o plugin.
 2. Acione **Routine Manager**: "Me ajude a configurar minha central de operações conforme minhas responsabilidades. Proponha primeiro a estrutura e deixe-me aprovar as fontes e o plano."
 3. Aprove o plano concreto. O assistente consulta recursos existentes, cria somente os módulos escolhidos e devolve os links da sua própria central.
 4. Depois, diga "Registre esta tarefa", "Atualize o projeto", "Registre este estudo" ou "Revise minha central".
@@ -54,3 +54,5 @@ python scripts/center.py audit --root ./my-center
 Abra `my-center/index.html`. O assistente atualiza os registros pelo contrato e revisão vigente; não há comandos locais de exclusão ou agendamento.
 
 [Instruções da skill](skills/routine-manager/SKILL.md) · [Adaptadores](skills/routine-manager/references/hosts.md) · [Referências](REFERENCES.md)
+
+[Licença MIT](LICENSE) · Versão 1.0.0

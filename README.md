@@ -27,7 +27,7 @@ On first use, your assistant proposes your own structure and asks for approval b
 
 ## How do I use it?
 
-1. Download the installable ZIP and upload it to a ChatGPT conversation with Plugin Creator and native Pages access. Ask to install the plugin.
+1. [Download the installable ZIP](https://github.com/FelipeRamon123/routine-manager/releases/tag/v1.0.0) and upload it to a ChatGPT conversation with Plugin Creator and native Pages access. Ask to install the plugin.
 2. Invoke **Routine Manager** and say: "Help me set up my operations center based on my actual responsibilities. Propose the structure first, and let me approve the sources and plan."
 3. Approve the exact plan. The agent checks for existing resources, creates only the chosen modules, and returns links to your own center.
 4. Later, say "Register this task", "Update the project", "Record this study session", or "Review my center".
@@ -54,3 +54,5 @@ python scripts/center.py audit --root ./my-center
 Open the generated `my-center/index.html`. To update through the agent, use the record contract and current revision; the local engine has no deletion or scheduling commands.
 
 [Skill instructions](skills/routine-manager/SKILL.md) · [Host adapters](skills/routine-manager/references/hosts.md) · [Method references](REFERENCES.md)
+
+[MIT License](LICENSE) · Version 1.0.0

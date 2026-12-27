@@ -1,6 +1,7 @@
 ---
 name: routine-manager
 description: "Use when asked to set up, review, or maintain a personal operations center: responsibilities, projects, tasks, calendar, learning, publications, agents, artifacts, governance or knowledge handoff. Adapt the structure to the recipient, preserve evidence and one canonical source, and maintain compact visual views."
+license: MIT
 ---
 # Routine Manager
 
