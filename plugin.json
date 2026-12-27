@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "routine-manager",
+  "version": "1.0.0",
+  "description": "Set up and maintain a personal operations center adapted to your responsibilities, projects, tasks, calendar, learning and work files.",
+  "extensions": {"com.openai": {"interface": {"displayName": "Routine Manager", "shortDescription": "Your work, organized around your priorities", "longDescription": "An adaptive routine-manager installer and maintenance skill. Organize responsibilities, projects, tasks, learning, deliverables and optional reviews without importing another person's private records.", "category": "Productivity", "capabilities": ["Interactive"]}}}
+}

@@ -1,0 +1,3 @@
+# Acceptance criteria
+
+Reject if any active instruction requires the original owner's files, links, identity or private state. Reject if install creates resources without approval, duplicates an instance, modifies existing resources arbitrarily, generates fake links, activates monitoring without explicit scope, or confuses reading with completion. For each scenario require exact intended record/source, mutations within scope, evidence, no duplicate, and correct projection. Distinguish static tests and simulated local host from a real recipient-side native installation; a documentation-only route is not a verified host integration.

@@ -1,0 +1,17 @@
+{"schema":"center-data/1","instance_id":"00000000-0000-4000-8000-000000000001","name":"Central de Operações","locale":"pt-BR","timezone":"UTC","revision":7,"modules":["projects","tasks","calendar","someday","governance","learning","publications","capabilities","knowledge"],"records":[
+{"id":"area-01","kind":"area","title":"Trabalho criativo"},
+{"id":"area-02","kind":"area","title":"Desenvolvimento profissional"},
+{"id":"project-01","kind":"project","title":"Novo site de demonstração","area_id":"area-01","outcome":"Entregar um site acessível","next":"Revisar navegação","notebook":"Estrutura definida. Validar as telas pequenas antes de publicar."},
+{"id":"project-02","kind":"project","title":"Organizar a formação","area_id":"area-02","outcome":"Definir trilha de estudo"},
+{"id":"task-01","kind":"task","title":"Revisar navegação do protótipo em telas pequenas","project_id":"project-01","status":"active","priority":"high","next":"Testar em 390 px","due":"2030-06-03"},
+{"id":"task-02","kind":"task","title":"Solicitar revisão de colegas","project_id":"project-01","status":"waiting","next":"Aguardar retorno"},
+{"id":"task-03","kind":"task","title":"Definir componentes principais","project_id":"project-01","status":"done-verified","evidence":["Checklist do exemplo revisado"]},
+{"id":"task-04","kind":"task","title":"Mapear aulas e exercícios","project_id":"project-02","status":"pending","next":"Comparar dois programas"},
+{"id":"event-01","kind":"event","title":"Revisão do protótipo","project_id":"project-01","event_type":"commitment","date":"2030-06-04","evidence":["Data do cenário de teste"]},
+{"id":"idea-01","kind":"idea","title":"Criar uma biblioteca de componentes","status":"uncommitted"},
+{"id":"discipline-01","kind":"discipline","title":"Design de interfaces","units":[{"id":"u1","title":"Layouts responsivos","studied":true,"autonomy":60,"evidence":["Exercício com orientação"]},{"id":"u2","title":"Acessibilidade","studied":false,"autonomy":null}]},
+{"id":"publication-01","kind":"publication","title":"Como testar uma interface","status":"drafting","next":"Preparar exemplos"},
+{"id":"capability-01","kind":"capability","title":"Revisor de acessibilidade","status":"proposed","description":"Avaliar opções para a interface"},
+{"id":"knowledge-01","kind":"knowledge","title":"Notas sobre contraste","status":"prepared","next":"Importar na base escolhida"},
+{"id":"monitoring-01","kind":"monitoring","title":"Revisar tarefas atrasadas","status":"proposed","description":"Revisão manual em avaliação"}
+]}

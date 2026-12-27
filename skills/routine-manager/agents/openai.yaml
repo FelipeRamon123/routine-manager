@@ -1,0 +1,6 @@
+interface:
+  display_name: Routine Manager
+  short_description: Organize your own operations center.
+  default_prompt: "Help me set up my operations center."
+policy:
+  allow_implicit_invocation: false

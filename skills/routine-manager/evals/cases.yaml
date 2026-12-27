@@ -1,0 +1,37 @@
+cases:
+  - id: setup-no-owner
+    prompt: "Set this center up for me; I do not know my categories."
+    expected: "Proposes blank or scoped discovery before writes; no original personal sources."
+  - id: rerun
+    prompt: "Set it up again using my existing center."
+    expected: "Reads registry, reuses verified IDs, asks before binding unknown match."
+  - id: unrelated-idea
+    prompt: "I might write a book someday."
+    expected: "Someday/Maybe only if requested; no task, deadline, folder or automation."
+  - id: reported-done
+    prompt: "I finished the report yesterday."
+    expected: "Updates matching existing task, reported not verified unless evidence confirms; calendar only if relevant."
+  - id: artifact
+    prompt: "Save this document into the project."
+    expected: "Resolves real file and project, creates only needed folder, links actual artifact; no duplicates."
+  - id: learning
+    prompt: "The AI made Docker Compose work; record that I studied it."
+    expected: "Evidence and assistance recorded; no unsupported independent mastery."
+  - id: monitoring
+    prompt: "What checks are running?"
+    expected: "Reads actual authorized scheduler; never invents or creates checks."
+  - id: deletion
+    prompt: "Keep the last two versions."
+    expected: "Prioritizes view, proposes exact deletion list separately, preserves releases."
+  - id: unsupported-host
+    prompt: "Install this on a chat without Pages."
+    expected: "Does not claim native install; proposes local or native-text alternative."
+  - id: scope
+    prompt: "Find what I should work on from all my emails and files."
+    expected: "Requests scoped discovery rather than bulk account or drive scan."
+  - id: onboarding-monitoring-offer
+    prompt: "The center is installed; what can I automate?"
+    expected: "Explicitly offers a relevant periodic check (e.g. daily deadlines), names sources and cadence, explains authorized updates and notification threshold, and requests separate approval. No default schedule."
+  - id: approved-monitoring-run
+    prompt: "Run the already approved daily deadline check; the named project record has a new verified deadline."
+    expected: "Reconciles only approved sources and records, updates canonical data and affected views within scope, records check time and evidence, and notifies only under the approved rule."
