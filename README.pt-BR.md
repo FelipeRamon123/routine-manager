@@ -6,6 +6,8 @@
 
 Uma skill para organizar a rotina e o trabalho dentro do ChatGPT. Conecta Space, Pastas, Pages e Chats/Projetos a uma central de operações adaptada às suas responsabilidades pessoais e profissionais.
 
+![Demonstração ilustrativa da central de operações no ChatGPT](assets/workspace-pt.png)
+
 ## Por quê?
 
 As conversas são ambientes de trabalho, mas decisões, próximas ações, prazos e arquivos ficam difíceis de reencontrar quando se espalham por várias conversas. A central oferece uma visão compacta dos compromissos sem substituir os ambientes onde o trabalho e o conhecimento já estão.

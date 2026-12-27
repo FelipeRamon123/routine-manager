@@ -6,6 +6,8 @@
 
 An agent skill for organizing your routine and work inside ChatGPT. It brings your Space, file folders, Pages and chats/projects into a navigable operations center, tailored to your personal and professional responsibilities.
 
+![Illustrative preview of the operations center inside ChatGPT](assets/workspace-en.png)
+
 ## Why?
 
 Conversations are useful for thinking and doing work, but decisions, next actions, deadlines and files become difficult to find across conversations. The center provides a compact view of those commitments without replacing the tools in which the work and knowledge already live.

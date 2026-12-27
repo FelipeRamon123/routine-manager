@@ -6,6 +6,8 @@
 
 Una skill para organizar tu rutina y tu trabajo dentro de ChatGPT. Conecta Space, carpetas, Pages y chats/proyectos a un centro de operaciones adaptado a tus responsabilidades personales y profesionales.
 
+![Vista ilustrativa del centro de operaciones en ChatGPT](assets/workspace-es.png)
+
 ## ¿Por qué?
 
 Las conversaciones sirven para pensar y trabajar, pero las decisiones, próximos pasos, plazos y archivos se dispersan. El centro ofrece una vista compacta de los compromisos sin sustituir las herramientas donde ya viven el trabajo y el conocimiento.
